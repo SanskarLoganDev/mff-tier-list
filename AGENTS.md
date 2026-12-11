@@ -59,6 +59,13 @@ Before finishing:
 
 ## Current change — 2026-12-11
 
+Git ignore cleanup:
+
+- Exclude `.github/` at the user's request, plus local tool/editor files, environments, caches, dependencies and generated build/test files. Keep AGENTS.md, source, tests, lockfiles and the bundled snapshot trackable.
+- Inspect tracked files before removing anything from the index. Use path-specific `git rm --cached` only if needed, retain local files, and do not rewrite history or push without authorization.
+- The user has initialized Git and made an initial commit. Older notes saying no repository was created describe earlier project state.
+- Verified 27 ignore/keep cases and `git ls-files -ci --exclude-standard`: no tracked files currently match the ignore rules. `.github/` is ignored and was not tracked in the inspected local commit/history, so no index removal was needed. Local files were retained; no commit, push or history rewrite was performed.
+
 Project organization revision:
 
 - [x] Move HTML, JavaScript, styles and local static assets into `frontend/`.

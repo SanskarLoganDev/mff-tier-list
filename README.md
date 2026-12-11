@@ -167,8 +167,10 @@ The frontend uses native JavaScript modules, SVG, system fonts and native dialog
 
 ## GitHub and hosting
 
-The code can be committed to GitHub. `.gitignore` excludes runtime cache, Python bytecode, dependency folders and secrets. The bundled source snapshot is intentionally included.
+`.gitignore` excludes `.github/` (as requested), local tool/editor files, runtime cache, Python environments and bytecode, dependency folders, build/test output and local environment files. Application source, tests, lockfiles, README.md, AGENTS.md and the bundled `data/snapshot.json` are intentionally included. Environment templates such as `.env.example` remain trackable.
 
-This version needs a Python process, so GitHub Pages alone cannot run it. A later deployment can run `python run.py --host 0.0.0.0 --port <port>` on a Python-capable host behind its HTTPS service. The bundled HTTP server is suitable for local development and small demos. No repository or public deployment has been created.
+Ignore rules prevent new files from being added; they do not remove files that were already committed. If a newly ignored path is still tracked, use `git rm --cached` for that specific path, then commit the removal. This keeps the local files. A normal removal commit does not erase earlier Git history.
+
+This version needs a Python process, so GitHub Pages alone cannot run it. A later deployment can run `python run.py --host 0.0.0.0 --port <port>` on a Python-capable host behind its HTTPS service. The bundled HTTP server is suitable for local development and small demos. No public deployment is configured by this project.
 
 Unofficial fan project. Rankings are attributed to Cynicalex; Marvel characters and game artwork belong to their respective owners.

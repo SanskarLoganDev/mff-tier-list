@@ -1,10 +1,62 @@
+# Local tool and editor files (the user wants .github excluded).
+/.github/
+/.codex/
+/.agents/
+/.aws/
+.vscode/
+.idea/
+*.code-workspace
+
+# Runtime cache and temporary files.
 .cache/
+tmp/
+temp/
+*.tmp
+*.log
+*.bak
+*~
+~$*
+
+# Python environments, bytecode and generated packages.
+.venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# JavaScript dependencies and generated output.
 node_modules/
+.npm/
+.pnpm-store/
+dist/
+build/
+
+# Test, coverage and analysis output.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+
+# Local environment settings; keep shareable templates tracked.
 .env
 .env.*
 !.env.example
+!.env.*.example
+
+# Operating-system files.
 .DS_Store
 Thumbs.db
-test-results/
+Desktop.ini
+
+# Keep application source, tests, lockfiles, README.md, AGENTS.md,
+# frontend/public assets and data/snapshot.json in version control.
