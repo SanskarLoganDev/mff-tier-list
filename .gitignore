@@ -1,0 +1,10 @@
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+test-results/

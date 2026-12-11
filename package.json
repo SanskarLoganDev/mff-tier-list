@@ -1,0 +1,12 @@
+{
+  "name": "mff-tier-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A simple live view of Cynicalex's Marvel Future Fight tier guide.",
+  "scripts": {
+    "start": "python run.py",
+    "test": "node --test tests/frontend/model.test.js",
+    "test:backend": "python -m unittest discover -s tests/backend -v"
+  }
+}

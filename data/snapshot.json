@@ -1,0 +1,4694 @@
+{
+  "version": "MFF 12.4.5 Tier List",
+  "sourceUrl": "https://docs.google.com/spreadsheets/d/1H0Hcl9oVZV9gA266xkJAqPv5bD1qwqhC5NeVbLj_-FE/edit#gid=1415561516",
+  "characters": [
+    {
+      "id": "psylocke",
+      "name": "Psylocke",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A5",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Seasonal uniform"
+      ],
+      "raw": "Psylocke 📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/psylocke_uni3.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "valeria-richards",
+      "name": "Valeria Richards",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A6",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Valeria Richards 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/valeriarichards01.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "thing",
+      "name": "Thing",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A7",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Thing 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/thing_uni3.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "she-hulk",
+      "name": "She-Hulk",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A8",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "She-Hulk 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/shehulk_uni4.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "abomination",
+      "name": "Abomination",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A9",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Abomination 🤝👑📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/abomination_uni1.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "black-panther",
+      "name": "Black Panther",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A10",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Black Panther",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/blackpanther_uni4.png",
+      "sourceRow": 10
+    },
+    {
+      "id": "amadeus-cho",
+      "name": "Amadeus Cho",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A11",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Amadeus Cho 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/amadeuscho_uni2.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A12",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Wave 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/wave_uni1.png",
+      "sourceRow": 12
+    },
+    {
+      "id": "sunspot",
+      "name": "Sunspot",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A13",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Sunspot🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sunspot_uni0.png",
+      "sourceRow": 13
+    },
+    {
+      "id": "hawkeye",
+      "name": "Hawkeye",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A14",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Hawkeye",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hawkeye_uni6.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "professor-x",
+      "name": "Professor X",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A15",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Professor X 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/professorx_uni2.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "angela",
+      "name": "Angela",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A16",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Angela 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/angela_uni3.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "ant-man",
+      "name": "Ant-Man",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A17",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Ant-Man",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/antman_uni6.png",
+      "sourceRow": 17
+    },
+    {
+      "id": "robbie-reyes",
+      "name": "Robbie Reyes",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A18",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Robbie Reyes 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/robbiereyes_uni1.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "jane-foster",
+      "name": "Jane Foster",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A19",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Jane Foster 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/janefoster_uni1.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A20",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Nebula",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/nebula_uni4.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "havok",
+      "name": "Havok",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A21",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Havok 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/havok01.png",
+      "sourceRow": 21
+    },
+    {
+      "id": "hercules",
+      "name": "Hercules",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A22",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Hercules 👑",
+      "portrait": null,
+      "sourceRow": 22
+    },
+    {
+      "id": "kraven",
+      "name": "Kraven",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A23",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Kraven 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kraventhehunter_uni1.png",
+      "sourceRow": 23
+    },
+    {
+      "id": "sylvie",
+      "name": "Sylvie",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A24",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Sylvie",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v3/mff/sylvie01.png",
+      "sourceRow": 24
+    },
+    {
+      "id": "moonstone",
+      "name": "Moonstone",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A25",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Moonstone",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/moonstone01.png",
+      "sourceRow": 25
+    },
+    {
+      "id": "kid-kaiju",
+      "name": "Kid Kaiju",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A26",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Kid Kaiju 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kidkaiju_uni1.png",
+      "sourceRow": 26
+    },
+    {
+      "id": "katy",
+      "name": "Katy",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A27",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Katy 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/katy01.png",
+      "sourceRow": 27
+    },
+    {
+      "id": "arachknight-2099",
+      "name": "Arachknight 2099",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A28",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Arachknight 2099 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/arachknight_uni1.png",
+      "sourceRow": 28
+    },
+    {
+      "id": "scream",
+      "name": "Scream",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A29",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Scream",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/scream_uni1.png",
+      "sourceRow": 29
+    },
+    {
+      "id": "hyperion",
+      "name": "Hyperion",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A30",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Hyperion 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hyperion_uni2.png",
+      "sourceRow": 30
+    },
+    {
+      "id": "the-hood",
+      "name": "The Hood",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A31",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "The Hood 👑",
+      "portrait": null,
+      "sourceRow": 31
+    },
+    {
+      "id": "iceman",
+      "name": "Iceman",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A32",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Seasonal uniform"
+      ],
+      "raw": "Iceman 📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/iceman_uni2.png",
+      "sourceRow": 32
+    },
+    {
+      "id": "spectrum",
+      "name": "Spectrum",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A33",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Spectrum 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/spectrum_uni1.png",
+      "sourceRow": 33
+    },
+    {
+      "id": "thena",
+      "name": "Thena",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A34",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Thena 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/thena_uni1.png",
+      "sourceRow": 34
+    },
+    {
+      "id": "supergiant",
+      "name": "Supergiant",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A35",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Supergiant 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/supergiant_uni1.png",
+      "sourceRow": 35
+    },
+    {
+      "id": "makkari",
+      "name": "Makkari",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A36",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Makkari",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/makkari_uni1.png",
+      "sourceRow": 36
+    },
+    {
+      "id": "electro",
+      "name": "Electro",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A37",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Electro 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/electro_uni1.png",
+      "sourceRow": 37
+    },
+    {
+      "id": "falcon-torres",
+      "name": "Falcon (Torres)",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A38",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Source footnote"
+      ],
+      "raw": "Falcon (Torres) 🤝*",
+      "portrait": null,
+      "sourceRow": 38
+    },
+    {
+      "id": "kitty-pryde",
+      "name": "Kitty Pryde",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A39",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Kitty Pryde 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kittypryde_uni1.png",
+      "sourceRow": 39
+    },
+    {
+      "id": "squirrel-girl",
+      "name": "Squirrel Girl",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A40",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Squirrel Girl 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/squirrelgirl_uni2.png",
+      "sourceRow": 40
+    },
+    {
+      "id": "war-tiger",
+      "name": "War Tiger",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A41",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "War Tiger",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/wartiger_uni1.png",
+      "sourceRow": 41
+    },
+    {
+      "id": "ulysses-klaue",
+      "name": "Ulysses Klaue",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A42",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Ulysses Klaue 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ulyssesklaue01.png",
+      "sourceRow": 42
+    },
+    {
+      "id": "viper",
+      "name": "Viper",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A43",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Viper 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/viper01.png",
+      "sourceRow": 43
+    },
+    {
+      "id": "blade",
+      "name": "Blade",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A44",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Blade 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/blade_uni3.png",
+      "sourceRow": 44
+    },
+    {
+      "id": "iron-hammer",
+      "name": "Iron Hammer",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A45",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Iron Hammer 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ironhammer01.png",
+      "sourceRow": 45
+    },
+    {
+      "id": "titania",
+      "name": "Titania",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A46",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Titania 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/titania_uni1.png",
+      "sourceRow": 46
+    },
+    {
+      "id": "kingo",
+      "name": "Kingo",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A47",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Kingo",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kingo_uni1.png",
+      "sourceRow": 47
+    },
+    {
+      "id": "quasar",
+      "name": "Quasar",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A48",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Quasar",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/quasar_uni1.png",
+      "sourceRow": 48
+    },
+    {
+      "id": "omega-red",
+      "name": "Omega Red",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A49",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Omega Red",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/omegared01.png",
+      "sourceRow": 49
+    },
+    {
+      "id": "silk",
+      "name": "Silk",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A50",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "Silk",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/silk_uni2.png",
+      "sourceRow": 50
+    },
+    {
+      "id": "white-tiger",
+      "name": "White Tiger",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A51",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [],
+      "raw": "White Tiger",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/whitetiger01.png",
+      "sourceRow": 51
+    },
+    {
+      "id": "iron-fist",
+      "name": "Iron Fist",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A52",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Iron Fist 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ironfist_uni4.png",
+      "sourceRow": 52
+    },
+    {
+      "id": "goliath",
+      "name": "Goliath",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A53",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Goliath 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/goliath01.png",
+      "sourceRow": 53
+    },
+    {
+      "id": "hydro-man",
+      "name": "Hydro-Man",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A54",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Hydro-Man 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hydroman01.png",
+      "sourceRow": 54
+    },
+    {
+      "id": "moon-girl",
+      "name": "Moon Girl",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A55",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Moon Girl 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/moongirl_uni1.png",
+      "sourceRow": 55
+    },
+    {
+      "id": "baron-zemo",
+      "name": "Baron Zemo",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A56",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Baron Zemo 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/baronzemo_uni1.png",
+      "sourceRow": 56
+    },
+    {
+      "id": "lincoln-campbell",
+      "name": "Lincoln Campbell",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A57",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Lincoln Campbell 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/lincolncampbell01.png",
+      "sourceRow": 57
+    },
+    {
+      "id": "cassie-lang",
+      "name": "Cassie Lang",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A58",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Cassie Lang 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/cassielang01.png",
+      "sourceRow": 58
+    },
+    {
+      "id": "gorgon",
+      "name": "Gorgon",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A59",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Gorgon 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/gorgon01.png",
+      "sourceRow": 59
+    },
+    {
+      "id": "modok",
+      "name": "MODOK",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A60",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "MODOK 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/modok_uni3.png",
+      "sourceRow": 60
+    },
+    {
+      "id": "daisy-johnson",
+      "name": "Daisy Johnson",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A61",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Daisy Johnson 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/daisyjohnson_uni2.png",
+      "sourceRow": 61
+    },
+    {
+      "id": "rocket-raccoon",
+      "name": "Rocket Raccoon",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useable",
+      "sourceCell": "A62",
+      "pve": "Useable",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Rocket Raccoon 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/rocketraccoon_uni6.png",
+      "sourceRow": 62
+    },
+    {
+      "id": "okoye",
+      "name": "Okoye",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A64",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Okoye",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v3/mff/okoye01.png",
+      "sourceRow": 64
+    },
+    {
+      "id": "spider-man-2099",
+      "name": "Spider-Man 2099",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A65",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Spider-Man 2099",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/spiderman2099_uni2.png",
+      "sourceRow": 65
+    },
+    {
+      "id": "morbius",
+      "name": "Morbius",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A66",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Morbius",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/morbius01.png",
+      "sourceRow": 66
+    },
+    {
+      "id": "aero",
+      "name": "Aero",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A67",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Aero",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/aero_uni1.png",
+      "sourceRow": 67
+    },
+    {
+      "id": "negasonic",
+      "name": "Negasonic",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A68",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Negasonic",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/negasonic01.png",
+      "sourceRow": 68
+    },
+    {
+      "id": "crossbones",
+      "name": "Crossbones",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A69",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Crossbones",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/crossbones_uni2.png",
+      "sourceRow": 69
+    },
+    {
+      "id": "baron-mordo",
+      "name": "Baron Mordo",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A70",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Baron Mordo",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/baronmordo_uni2.png",
+      "sourceRow": 70
+    },
+    {
+      "id": "giant-man-pym",
+      "name": "Giant-Man (Pym)",
+      "type": "Universal",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A71",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Giant-Man (Pym)",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/giantman_uni2.png",
+      "sourceRow": 71
+    },
+    {
+      "id": "darkhawk",
+      "name": "Darkhawk",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A72",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Darkhawk",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/darkhawk01.png",
+      "sourceRow": 72
+    },
+    {
+      "id": "gorilla-man",
+      "name": "Gorilla Man",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A73",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Gorilla Man",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/gorillaman01.png",
+      "sourceRow": 73
+    },
+    {
+      "id": "minn-erva",
+      "name": "Minn-Erva",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A74",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Minn-Erva",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/minnerva_uni1.png",
+      "sourceRow": 74
+    },
+    {
+      "id": "yellowjacket",
+      "name": "Yellowjacket",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A75",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Yellowjacket",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/yellowjacket_uni1.png",
+      "sourceRow": 75
+    },
+    {
+      "id": "skurge",
+      "name": "Skurge",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A76",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Skurge",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/skurge01.png",
+      "sourceRow": 76
+    },
+    {
+      "id": "singularity",
+      "name": "Singularity",
+      "type": "Universal",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A77",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Singularity",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/singularity01.png",
+      "sourceRow": 77
+    },
+    {
+      "id": "lash",
+      "name": "Lash",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A78",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Lash",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/lash_uni1.png",
+      "sourceRow": 78
+    },
+    {
+      "id": "whiplash",
+      "name": "Whiplash",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A79",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Whiplash",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/whiplash01.png",
+      "sourceRow": 79
+    },
+    {
+      "id": "songbird",
+      "name": "Songbird",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A80",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Songbird",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/songbird01.png",
+      "sourceRow": 80
+    },
+    {
+      "id": "deathlok",
+      "name": "Deathlok",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A81",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Deathlok",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/deathlok_uni1.png",
+      "sourceRow": 81
+    },
+    {
+      "id": "inferno",
+      "name": "Inferno",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A82",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Inferno",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/inferno_uni1.png",
+      "sourceRow": 82
+    },
+    {
+      "id": "maximus",
+      "name": "Maximus",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A83",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Maximus",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/maximus01.png",
+      "sourceRow": 83
+    },
+    {
+      "id": "ulik",
+      "name": "Ulik",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A84",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Ulik",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ulik01.png",
+      "sourceRow": 84
+    },
+    {
+      "id": "hulkling",
+      "name": "Hulkling",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A85",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Hulkling",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hulkling01.png",
+      "sourceRow": 85
+    },
+    {
+      "id": "warpath",
+      "name": "Warpath",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A86",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Warpath",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/warpath01.png",
+      "sourceRow": 86
+    },
+    {
+      "id": "lizard",
+      "name": "Lizard",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A87",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Lizard",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/lizard01.png",
+      "sourceRow": 87
+    },
+    {
+      "id": "killmonger",
+      "name": "Killmonger",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A88",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Killmonger",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/killmonger_uni1.png",
+      "sourceRow": 88
+    },
+    {
+      "id": "molten-man",
+      "name": "Molten Man",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A89",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Molten Man",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/moltenman01.png",
+      "sourceRow": 89
+    },
+    {
+      "id": "hellcat",
+      "name": "Hellcat",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A90",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Hellcat",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hellcat01.png",
+      "sourceRow": 90
+    },
+    {
+      "id": "korath",
+      "name": "Korath",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A91",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Korath",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/korath01.png",
+      "sourceRow": 91
+    },
+    {
+      "id": "fandral",
+      "name": "Fandral",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A92",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Fandral",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/fandral01.png",
+      "sourceRow": 92
+    },
+    {
+      "id": "agent-13",
+      "name": "Agent 13",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A93",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Agent 13",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/agent13_uni1.png",
+      "sourceRow": 93
+    },
+    {
+      "id": "elsa-bloodstone",
+      "name": "Elsa Bloodstone",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A94",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Elsa Bloodstone",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/elsabloodstone_uni2.png",
+      "sourceRow": 94
+    },
+    {
+      "id": "nightcrawler",
+      "name": "Nightcrawler",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A95",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Nightcrawler",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/nightcrawler_uni2.png",
+      "sourceRow": 95
+    },
+    {
+      "id": "vulture",
+      "name": "Vulture",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A96",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Vulture",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/vulture_uni1.png",
+      "sourceRow": 96
+    },
+    {
+      "id": "mockingbird",
+      "name": "Mockingbird",
+      "type": "Speed",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A97",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Mockingbird",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mockingbird_uni2.png",
+      "sourceRow": 97
+    },
+    {
+      "id": "kaecilius",
+      "name": "Kaecilius",
+      "type": "Blast",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A98",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Kaecilius",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kaecilius01.png",
+      "sourceRow": 98
+    },
+    {
+      "id": "hogun",
+      "name": "Hogun",
+      "type": "Combat",
+      "group": "meme",
+      "sourceTier": "Meme Tier",
+      "sourceCell": "A99",
+      "pve": null,
+      "pvp": null,
+      "traits": [],
+      "raw": "Hogun",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hogun01.png",
+      "sourceRow": 99
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B5",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Seasonal uniform"
+      ],
+      "raw": "Rogue 📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/rogue_uni4.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "proxima-midnight",
+      "name": "Proxima Midnight",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B6",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Proxima Midnight 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/proximamidnight_uni2.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "kamala-khan",
+      "name": "Kamala Khan",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B7",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [],
+      "raw": "Kamala Khan",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kamalakhan_uni4.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "gladiator",
+      "name": "Gladiator",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B8",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Gladiator 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_101/v1/mff/gladiator_uni1.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B9",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Needs artifact",
+        "Seasonal uniform"
+      ],
+      "raw": "Crystal 🧩📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/crystal_uni2.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "gambit",
+      "name": "Gambit",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B10",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Gambit 👑📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/gambit_uni2.png",
+      "sourceRow": 10
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B11",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [],
+      "raw": "Thor",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/thor_uni9.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "kid-omega",
+      "name": "Kid Omega",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B12",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Kid Omega 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kidomega01.png",
+      "sourceRow": 12
+    },
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B13",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Zeus 👑😈",
+      "portrait": null,
+      "sourceRow": 13
+    },
+    {
+      "id": "namor",
+      "name": "Namor",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B14",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [],
+      "raw": "Namor",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/namor_uni2.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B15",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [],
+      "raw": "Iron Man",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ironman_uni10.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "moon-knight",
+      "name": "Moon Knight",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B16",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Moon Knight 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/moonknight_uni3.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "crescent",
+      "name": "Crescent",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B17",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Crescent 👑📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/crescent_uni2.png",
+      "sourceRow": 17
+    },
+    {
+      "id": "kingpin",
+      "name": "Kingpin",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B18",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Kingpin 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kingpin_uni3.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "hope-summers",
+      "name": "Hope Summers",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B19",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Hope Summers 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hopesummers01.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "gwenpool",
+      "name": "Gwenpool",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B20",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "No T4 needed"
+      ],
+      "raw": "Gwenpool ☢️",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/gwenpool_uni4.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "doctor-octopus",
+      "name": "Doctor Octopus",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B21",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [],
+      "raw": "Doctor Octopus",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/doctoroctopus_uni4.png",
+      "sourceRow": 21
+    },
+    {
+      "id": "human-torch",
+      "name": "Human Torch",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B22",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Easy PvE"
+      ],
+      "raw": "Human Torch 😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/humantorch_uni3.png",
+      "sourceRow": 22
+    },
+    {
+      "id": "scarlet-spider",
+      "name": "Scarlet Spider",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B23",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Seasonal uniform"
+      ],
+      "raw": "Scarlet Spider 🤝📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/scarletspider_uni1.png",
+      "sourceRow": 23
+    },
+    {
+      "id": "sif",
+      "name": "Sif",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B24",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Sif 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sif_uni2.png",
+      "sourceRow": 24
+    },
+    {
+      "id": "mystique",
+      "name": "Mystique",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B25",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Mystique 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mystique01.png",
+      "sourceRow": 25
+    },
+    {
+      "id": "misty-knight",
+      "name": "Misty Knight",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B26",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Misty Knight 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mistyknight01.png",
+      "sourceRow": 26
+    },
+    {
+      "id": "karnak",
+      "name": "Karnak",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B27",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Karnak 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/karnak_uni1.png",
+      "sourceRow": 27
+    },
+    {
+      "id": "cable",
+      "name": "Cable",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B28",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Cable 👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/cable_uni5.png",
+      "sourceRow": 28
+    },
+    {
+      "id": "hellstorm",
+      "name": "Hellstorm",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B29",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [],
+      "raw": "Hellstorm",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hellstorm01.png",
+      "sourceRow": 29
+    },
+    {
+      "id": "war-machine",
+      "name": "War Machine",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B30",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "War Machine 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/warmachine_uni8.png",
+      "sourceRow": 30
+    },
+    {
+      "id": "spider-woman",
+      "name": "Spider-Woman",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B31",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Spider-Woman 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/spiderwoman_uni1.png",
+      "sourceRow": 31
+    },
+    {
+      "id": "sharon-rogers",
+      "name": "Sharon Rogers",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B32",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Seasonal uniform",
+        "Easy PvE"
+      ],
+      "raw": "Sharon Rogers 😈📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sharonrogers_uni6.png",
+      "sourceRow": 32
+    },
+    {
+      "id": "groot",
+      "name": "Groot",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B33",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Groot 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/groot_uni5.png",
+      "sourceRow": 33
+    },
+    {
+      "id": "star-lord",
+      "name": "Star-Lord",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B34",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Star-Lord 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/starlord_uni6.png",
+      "sourceRow": 34
+    },
+    {
+      "id": "beta-ray-bill",
+      "name": "Beta Ray Bill",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Useful",
+      "sourceCell": "B35",
+      "pve": "Useful",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Beta Ray Bill 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/betaraybill_uni1.png",
+      "sourceRow": 35
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C5",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Easy PvE"
+      ],
+      "raw": "Storm 🤝😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/storm_uni4.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "scarlet-witch",
+      "name": "Scarlet Witch",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C6",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Scarlet Witch 👑😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/scarletwitch_uni6.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "ares",
+      "name": "Ares",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C7",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [],
+      "raw": "Ares",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ares01.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "bullseye",
+      "name": "Bullseye",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C8",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Bullseye 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/bullseye_uni3.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "ghost-panther",
+      "name": "Ghost Panther",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C9",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Ghost Panther 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ghostpanther01.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "dr-strange",
+      "name": "Dr Strange",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C10",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Dr Strange 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v3/mff/doctorstrange_uni6.png",
+      "sourceRow": 10
+    },
+    {
+      "id": "scorpion",
+      "name": "Scorpion",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C11",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Easy PvE"
+      ],
+      "raw": "Scorpion 😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/scorpion01.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "lilandra",
+      "name": "Lilandra",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C12",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Lilandra🤝👑🧩",
+      "portrait": null,
+      "sourceRow": 12
+    },
+    {
+      "id": "yondu",
+      "name": "Yondu",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C13",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Seasonal uniform"
+      ],
+      "raw": "Yondu 📆🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/yondu_uni2.png",
+      "sourceRow": 13
+    },
+    {
+      "id": "sandman",
+      "name": "Sandman",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C14",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Seasonal uniform"
+      ],
+      "raw": "Sandman 🤝📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sandman01.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "apocalypse",
+      "name": "Apocalypse",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C15",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership",
+        "PvP marker"
+      ],
+      "raw": "Apocalypse 🤝👑🔨🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/apocalypse_uni2.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C16",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Hades 👑😈",
+      "portrait": null,
+      "sourceRow": 16
+    },
+    {
+      "id": "annihilus",
+      "name": "Annihilus",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C17",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Annihilus 👑",
+      "portrait": null,
+      "sourceRow": 17
+    },
+    {
+      "id": "clea",
+      "name": "Clea",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C18",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [],
+      "raw": "Clea",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/clea01.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "winter-soldier",
+      "name": "Winter Soldier",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C19",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Winter Soldier 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/wintersoldier_uni4.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "gamora",
+      "name": "Gamora",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C20",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Gamora 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/gamora_uni5.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C21",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Athena 👑🤝",
+      "portrait": null,
+      "sourceRow": 21
+    },
+    {
+      "id": "sin",
+      "name": "Sin",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C22",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Sin 🤝👑📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sin_uni1.png",
+      "sourceRow": 22
+    },
+    {
+      "id": "ironheart",
+      "name": "Ironheart",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C23",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Ironheart 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ironheart_uni1.png",
+      "sourceRow": 23
+    },
+    {
+      "id": "enchantress",
+      "name": "Enchantress",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C24",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Enchantress 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/enchantress_uni2.png",
+      "sourceRow": 24
+    },
+    {
+      "id": "medusa",
+      "name": "Medusa",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C25",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Medusa 🤝👑📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/medusa_uni2.png",
+      "sourceRow": 25
+    },
+    {
+      "id": "mysterio",
+      "name": "Mysterio",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C26",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Seasonal uniform"
+      ],
+      "raw": "Mysterio 🤝📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mysterio_uni2.png",
+      "sourceRow": 26
+    },
+    {
+      "id": "polaris",
+      "name": "Polaris",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "Low Meta",
+      "sourceCell": "C27",
+      "pve": "Low Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Polaris🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/polaris01.png",
+      "sourceRow": 27
+    },
+    {
+      "id": "mephisto",
+      "name": "Mephisto",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D5",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Mephisto 👑😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mephisto_uni1.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "sister-grimm",
+      "name": "Sister Grimm",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D6",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Seasonal uniform",
+        "Easy PvE"
+      ],
+      "raw": "Sister Grimm 🤝📆😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sistergrimm_uni2.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "odin",
+      "name": "Odin",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D7",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Easy PvE",
+        "No T4 needed"
+      ],
+      "raw": "Odin 👑😈☢️",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/odin_uni2.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "green-goblin",
+      "name": "Green Goblin",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D8",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Green Goblin 👑🤝😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/greengoblin_uni4.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "miles-morales",
+      "name": "Miles Morales",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D9",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Miles Morales 👑📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/milesmorales_uni4.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "deathbird",
+      "name": "Deathbird",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D10",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [],
+      "raw": "Deathbird",
+      "portrait": null,
+      "sourceRow": 10
+    },
+    {
+      "id": "luna-snow",
+      "name": "Luna Snow",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D11",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Luna Snow 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/lunasnow_uni4.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "magneto",
+      "name": "Magneto",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D12",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Magneto 👑😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/magneto_uni3.png",
+      "sourceRow": 12
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D13",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [],
+      "raw": "Loki",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/loki_uni7.png",
+      "sourceRow": 13
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D14",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Hulk 👑😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hulk_uni8.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "venom",
+      "name": "Venom",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D15",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [],
+      "raw": "Venom",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/venom_uni5.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "black-bolt",
+      "name": "Black Bolt",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D16",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Black Bolt 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/blackbolt_uni4.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "satana",
+      "name": "Satana",
+      "type": "Universal",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D17",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Satana 🤝👑📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/satana_uni2.png",
+      "sourceRow": 17
+    },
+    {
+      "id": "nick-fury",
+      "name": "Nick Fury",
+      "type": "Speed",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D18",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Nick Fury 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/nickfury_uni1.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "taskmaster",
+      "name": "Taskmaster",
+      "type": "Combat",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D19",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Taskmaster 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/taskmaster_uni1.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D20",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Cyclops 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/cyclops_uni5.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "dazzler",
+      "name": "Dazzler",
+      "type": "Blast",
+      "group": "pve",
+      "sourceTier": "High Meta",
+      "sourceCell": "D21",
+      "pve": "High Meta",
+      "pvp": null,
+      "traits": [
+        "Support"
+      ],
+      "raw": "Dazzler 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/dazzler01.png",
+      "sourceRow": 21
+    },
+    {
+      "id": "jean-grey",
+      "name": "Jean Grey",
+      "type": "Universal",
+      "group": "beyond",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E5",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Leadership",
+        "Seasonal uniform",
+        "Easy PvE"
+      ],
+      "raw": "Jean Grey 👑📆😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/jeangrey_uni3.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "gorr",
+      "name": "Gorr",
+      "type": "Universal",
+      "group": "beyond",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E6",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Gorr 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/gorr01.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "knull",
+      "name": "Knull",
+      "type": "Universal",
+      "group": "beyond",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E7",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Knull 👑😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/knull_uni1.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "type": "Combat",
+      "group": "beyond",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E8",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Wolverine 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/wolverine_uni7.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "kang",
+      "name": "Kang",
+      "type": "Universal",
+      "group": "beyond",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E9",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Kang 👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/kang01.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "ghost-rider",
+      "name": "Ghost Rider",
+      "type": "Universal",
+      "group": "beyond",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E10",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Ghost Rider 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ghostrider_uni4.png",
+      "sourceRow": 10
+    },
+    {
+      "id": "jeff",
+      "name": "Jeff",
+      "type": "Blast",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E12",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Jeff 🤝",
+      "portrait": null,
+      "sourceRow": 12
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "type": "Combat",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E13",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Valkyrie 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/valkyrie_uni2.png",
+      "sourceRow": 13
+    },
+    {
+      "id": "morgan-le-fay",
+      "name": "Morgan Le Fay",
+      "type": "Universal",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E14",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Morgan Le Fay 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/morganlefay_uni1.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "agent-venom",
+      "name": "Agent Venom",
+      "type": "Combat",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E15",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Agent Venom 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/agentvenom_uni3.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "nova-richard",
+      "name": "Nova (Richard)",
+      "type": "Universal",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E16",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Nova (Richard) 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/novarichard01.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "white-fox",
+      "name": "White Fox",
+      "type": "Speed",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E17",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support"
+      ],
+      "raw": "White Fox 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/whitefox_uni2.png",
+      "sourceRow": 17
+    },
+    {
+      "id": "black-cat",
+      "name": "Black Cat",
+      "type": "Speed",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E18",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Black Cat 🤝👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/blackcat_uni3.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "m-baku",
+      "name": "M'Baku",
+      "type": "Combat",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E19",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "M'Baku 🤝👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mbaku01.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "ronan",
+      "name": "Ronan",
+      "type": "Universal",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E20",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Ronan 🤝👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ronan_uni3.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "doctor-voodoo",
+      "name": "Doctor Voodoo",
+      "type": "Universal",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E21",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Doctor Voodoo 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/doctorvoodoo_uni1.png",
+      "sourceRow": 21
+    },
+    {
+      "id": "red-skull",
+      "name": "Red Skull",
+      "type": "Blast",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E22",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Seasonal uniform"
+      ],
+      "raw": "Red Skull 🤝📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/redskull_uni2.png",
+      "sourceRow": 22
+    },
+    {
+      "id": "phil-coulson",
+      "name": "Phil Coulson",
+      "type": "Blast",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E23",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Seasonal uniform"
+      ],
+      "raw": "Phil Coulson 🤝📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/philcoulson_uni2.png",
+      "sourceRow": 23
+    },
+    {
+      "id": "ancient-one",
+      "name": "Ancient One",
+      "type": "Blast",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E24",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Leadership",
+        "Seasonal uniform",
+        "Source footnote"
+      ],
+      "raw": "Ancient One🤝👑 *📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ancientone_uni2.png",
+      "sourceRow": 24
+    },
+    {
+      "id": "shuri",
+      "name": "Shuri",
+      "type": "Speed",
+      "group": "support",
+      "sourceTier": "Beyond Meta",
+      "sourceCell": "E25",
+      "pve": "Beyond Meta",
+      "pvp": "Beyond Meta",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Shuri 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/shuri_uni3.png",
+      "sourceRow": 25
+    },
+    {
+      "id": "galactus",
+      "name": "Galactus",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F5",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Galactus 🤝👑🧩",
+      "portrait": null,
+      "sourceRow": 5
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F6",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Sentry 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sentry_uni1.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "dormammu",
+      "name": "Dormammu",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F7",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Dormammu 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/dormammu_uni1.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "madelyne-pryor",
+      "name": "Madelyne Pryor",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F8",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Needs artifact",
+        "Seasonal uniform"
+      ],
+      "raw": "Madelyne Pryor 🧩📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v2/mff/madelynepryor01.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F9",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Spider-Man 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/spiderman_uni11.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "vulcan",
+      "name": "Vulcan",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F10",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Vulcan 👑🧩",
+      "portrait": null,
+      "sourceRow": 10
+    },
+    {
+      "id": "magik",
+      "name": "Magik",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F11",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Magik 👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/magik_uni3.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F12",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Rhino 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/rhino01.png",
+      "sourceRow": 12
+    },
+    {
+      "id": "thanos",
+      "name": "Thanos",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F13",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Thanos 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/thanos_uni6.png",
+      "sourceRow": 13
+    },
+    {
+      "id": "hela",
+      "name": "Hela",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F14",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Hela 🤝👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hela_uni3.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "emma-frost",
+      "name": "Emma Frost",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F15",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Needs artifact",
+        "Seasonal uniform"
+      ],
+      "raw": "Emma Frost 🧩📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/emmafrost_uni3.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "adam-warlock",
+      "name": "Adam Warlock",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F16",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Adam Warlock 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/adamwarlock_uni2.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "captain-america",
+      "name": "Captain America",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F17",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Captain America 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v3/mff/captainamerica_uni13.png",
+      "sourceRow": 17
+    },
+    {
+      "id": "america-chavez",
+      "name": "America Chavez",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F18",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Support"
+      ],
+      "raw": "America Chavez 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/americachavez_uni2.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "stryfe",
+      "name": "Stryfe",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "High Meta",
+      "sourceCell": "F19",
+      "pve": null,
+      "pvp": "High Meta",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Stryfe 🤝👑🧩📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/stryfe_uni1.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "wasp",
+      "name": "Wasp",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G5",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Wasp 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/wasp01.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "shang-chi",
+      "name": "Shang-Chi",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G6",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [],
+      "raw": "Shang-Chi",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/shangchi_uni1.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "ebony-maw",
+      "name": "Ebony Maw",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G7",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Ebony Maw 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ebonymaw_uni2.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "shalla-bal",
+      "name": "Shalla-Bal",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G8",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Shalla-Bal 🤝🧩",
+      "portrait": null,
+      "sourceRow": 8
+    },
+    {
+      "id": "silver-surfer",
+      "name": "Silver Surfer",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G9",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Silver Surfer 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/silversurfer_uni2.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "victorious",
+      "name": "Victorious",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G10",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Victorious 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/victorious_uni1.png",
+      "sourceRow": 10
+    },
+    {
+      "id": "jubilee",
+      "name": "Jubilee",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G11",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Jubilee 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/jubilee01.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "sentinel",
+      "name": "Sentinel",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G12",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Sentinel 👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sentinel_uni1.png",
+      "sourceRow": 12
+    },
+    {
+      "id": "beast",
+      "name": "Beast",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G13",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Leadership",
+        "PvP marker"
+      ],
+      "raw": "Beast 🤝👑🔨",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/beast_uni4.png",
+      "sourceRow": 13
+    },
+    {
+      "id": "weapon-hex",
+      "name": "Weapon Hex",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G14",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Seasonal uniform"
+      ],
+      "raw": "Weapon Hex 🤝📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/weaponhex_uni1.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "carnage",
+      "name": "Carnage",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G15",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Carnage 👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/carnage_uni3.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "wiccan",
+      "name": "Wiccan",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G16",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Wiccan 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/wiccan01.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "sue-storm",
+      "name": "Sue Storm",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G17",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Leadership",
+        "Easy PvE"
+      ],
+      "raw": "Sue Storm 👑🤝😈",
+      "portrait": null,
+      "sourceRow": 17
+    },
+    {
+      "id": "silver-samurai",
+      "name": "Silver Samurai",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G18",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Silver Samurai 🤝",
+      "portrait": null,
+      "sourceRow": 18
+    },
+    {
+      "id": "rescue",
+      "name": "Rescue",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G19",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Rescue 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/rescue_uni2.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "rachel-summers",
+      "name": "Rachel Summers",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G20",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Rachel Summers 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/rachelsummers_uni1.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "doctor-doom",
+      "name": "Doctor Doom",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G21",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Doctor Doom 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/doctordoom_uni2.png",
+      "sourceRow": 21
+    },
+    {
+      "id": "phyla-vell",
+      "name": "Phyla-Vell",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G22",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Support",
+        "Easy PvE"
+      ],
+      "raw": "Phyla-Vell 🤝😈",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/phylavell01.png",
+      "sourceRow": 22
+    },
+    {
+      "id": "black-widow",
+      "name": "Black Widow",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G23",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Black Widow 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/blackwidow_uni10.png",
+      "sourceRow": 23
+    },
+    {
+      "id": "kate-bishop",
+      "name": "Kate Bishop",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Low Meta",
+      "sourceCell": "G24",
+      "pve": null,
+      "pvp": "Low Meta",
+      "traits": [],
+      "raw": "Kate Bishop",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/katebishop_uni1.png",
+      "sourceRow": 24
+    },
+    {
+      "id": "mr-fantastic",
+      "name": "Mr Fantastic",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H5",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Mr Fantastic 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/misterfantastic_uni3.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H6",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Deadpool 👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/deadpool_uni8.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "quicksilver",
+      "name": "Quicksilver",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H7",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Quicksilver 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/quicksilver_uni4.png",
+      "sourceRow": 7
+    },
+    {
+      "id": "mantis",
+      "name": "Mantis",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H8",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Mantis 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mantis_uni1.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "punisher",
+      "name": "Punisher",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H9",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [],
+      "raw": "Punisher",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/punisher_uni7.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "destroyer",
+      "name": "Destroyer",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H10",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Destroyer 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/destroyer_uni1.png",
+      "sourceRow": 10
+    },
+    {
+      "id": "franklin-richards",
+      "name": "Franklin Richards",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H11",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Franklin Richards 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/franklinrichards01.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "juggernaut",
+      "name": "Juggernaut",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H12",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Juggernaut 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/juggernaut_uni1.png",
+      "sourceRow": 12
+    },
+    {
+      "id": "agatha",
+      "name": "Agatha",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H13",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Agatha 🤝",
+      "portrait": null,
+      "sourceRow": 13
+    },
+    {
+      "id": "captain-marvel",
+      "name": "Captain Marvel",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H14",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Captain Marvel 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/captainmarvel_uni6.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "blue-dragon",
+      "name": "Blue Dragon",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H15",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Blue Dragon 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/bluedragon_uni1.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "sersi",
+      "name": "Sersi",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H16",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Needs artifact"
+      ],
+      "raw": "Sersi 🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sersi_uni1.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "ultron",
+      "name": "Ultron",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H17",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Ultron 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ultron_uni4.png",
+      "sourceRow": 17
+    },
+    {
+      "id": "kahhori",
+      "name": "Kahhori",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H18",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Kahhori 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v2/mff/kahhori01.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "morph",
+      "name": "Morph",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H19",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Morph 🤝",
+      "portrait": null,
+      "sourceRow": 19
+    },
+    {
+      "id": "molecule-man",
+      "name": "Molecule Man",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H20",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Molecule Man 👑🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/moleculeman01.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "black-knight",
+      "name": "Black Knight",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H21",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "PvP marker"
+      ],
+      "raw": "Black Knight 🤝🔨",
+      "portrait": null,
+      "sourceRow": 21
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H22",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Echo 👑🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/echo_uni2.png",
+      "sourceRow": 22
+    },
+    {
+      "id": "colossus",
+      "name": "Colossus",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H23",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Colossus 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/colossus_uni3.png",
+      "sourceRow": 23
+    },
+    {
+      "id": "exodus",
+      "name": "Exodus",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H24",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Exodus 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/exodus01.png",
+      "sourceRow": 24
+    },
+    {
+      "id": "wong",
+      "name": "Wong",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H25",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Wong 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v3/mff/wong_uni3.png",
+      "sourceRow": 25
+    },
+    {
+      "id": "angel",
+      "name": "Angel",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H26",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership",
+        "Seasonal uniform"
+      ],
+      "raw": "Angel 🤝👑🧩📆",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/angel_uni3.png",
+      "sourceRow": 26
+    },
+    {
+      "id": "red-she-hulk",
+      "name": "Red She-Hulk",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H27",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Red She-Hulk 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/redshehulk01.png",
+      "sourceRow": 27
+    },
+    {
+      "id": "leader",
+      "name": "Leader",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H28",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Leader 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/leader01.png",
+      "sourceRow": 28
+    },
+    {
+      "id": "daredevil",
+      "name": "Daredevil",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H29",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [],
+      "raw": "Daredevil",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/daredevil_uni4.png",
+      "sourceRow": 29
+    },
+    {
+      "id": "elektra",
+      "name": "Elektra",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H30",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [],
+      "raw": "Elektra",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/elektra_uni2.png",
+      "sourceRow": 30
+    },
+    {
+      "id": "x-23",
+      "name": "X-23",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H31",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "X-23 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/x23_uni3.png",
+      "sourceRow": 31
+    },
+    {
+      "id": "sleeper",
+      "name": "Sleeper",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useful",
+      "sourceCell": "H32",
+      "pve": null,
+      "pvp": "Useful",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership",
+        "PvP marker"
+      ],
+      "raw": "Sleeper 🔨👑🤝🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sleeper01.png",
+      "sourceRow": 32
+    },
+    {
+      "id": "yelena-belova",
+      "name": "Yelena Belova",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I5",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Yelena Belova",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/yelenabelova_uni2.png",
+      "sourceRow": 5
+    },
+    {
+      "id": "black-swan",
+      "name": "Black Swan",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I6",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Black Swan 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v3/mff/blackswan01.png",
+      "sourceRow": 6
+    },
+    {
+      "id": "cap-falcon",
+      "name": "Cap Falcon",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I7",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Source footnote"
+      ],
+      "raw": "Cap Falcon 🤝*",
+      "portrait": null,
+      "sourceRow": 7
+    },
+    {
+      "id": "drax",
+      "name": "Drax",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I8",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Drax",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/drax_uni2.png",
+      "sourceRow": 8
+    },
+    {
+      "id": "sunbird",
+      "name": "Sunbird",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I9",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Source footnote"
+      ],
+      "raw": "Sunbird 🤝*",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sunbird_uni1.png",
+      "sourceRow": 9
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I10",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Needs artifact",
+        "Leadership"
+      ],
+      "raw": "Vision 🤝🧩👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/vision_uni3.png",
+      "sourceRow": 10
+    },
+    {
+      "id": "red-hulk",
+      "name": "Red Hulk",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I11",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Leadership",
+        "ABX / ABL"
+      ],
+      "raw": "Red Hulk 👑🤝🎯",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/redhulk_uni3.png",
+      "sourceRow": 11
+    },
+    {
+      "id": "bishop",
+      "name": "Bishop",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I12",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Bishop 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/bishop01.png",
+      "sourceRow": 12
+    },
+    {
+      "id": "hulkbuster",
+      "name": "Hulkbuster",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I13",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Hulkbuster 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/hulkbuster_uni4.png",
+      "sourceRow": 13
+    },
+    {
+      "id": "corvus",
+      "name": "Corvus",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I14",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Corvus",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/corvusglaive_uni2.png",
+      "sourceRow": 14
+    },
+    {
+      "id": "shadow-shell",
+      "name": "Shadow Shell",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I15",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Shadow Shell 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/shadowshell_uni1.png",
+      "sourceRow": 15
+    },
+    {
+      "id": "red-guardian",
+      "name": "Red Guardian",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I16",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Red Guardian",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/redguardian_uni1.png",
+      "sourceRow": 16
+    },
+    {
+      "id": "blue-marvel",
+      "name": "Blue Marvel",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I17",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Blue Marvel 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/bluemarvel_uni1.png",
+      "sourceRow": 17
+    },
+    {
+      "id": "spider-gwen",
+      "name": "Spider-Gwen",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I18",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Spider-Gwen",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/spidergwen_uni3.png",
+      "sourceRow": 18
+    },
+    {
+      "id": "gilgamesh",
+      "name": "Gilgamesh",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I19",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Gilgamesh 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/gilgamesh_uni1.png",
+      "sourceRow": 19
+    },
+    {
+      "id": "man-thing",
+      "name": "Man-Thing",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I20",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Man-Thing👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/manthing01.png",
+      "sourceRow": 20
+    },
+    {
+      "id": "black-dwarf",
+      "name": "Black Dwarf",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I21",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Black Dwarf 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/blackdwarf_uni2.png",
+      "sourceRow": 21
+    },
+    {
+      "id": "nova-sam",
+      "name": "Nova (Sam)",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I22",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Nova (Sam) 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/novasam01.png",
+      "sourceRow": 22
+    },
+    {
+      "id": "wenwu",
+      "name": "Wenwu",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I23",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Wenwu 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/wenwu_uni1.png",
+      "sourceRow": 23
+    },
+    {
+      "id": "malekith",
+      "name": "Malekith",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I24",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Malekith 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/malekith_uni2.png",
+      "sourceRow": 24
+    },
+    {
+      "id": "mister-sinister",
+      "name": "Mister Sinister",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I25",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Mister Sinister 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/mistersinister_uni1.png",
+      "sourceRow": 25
+    },
+    {
+      "id": "thane",
+      "name": "Thane",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I26",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Thane 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/thane01.png",
+      "sourceRow": 26
+    },
+    {
+      "id": "wendell-vaughn",
+      "name": "Wendell Vaughn",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I27",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Wendell Vaughn 👑🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_101/v1/mff/quasarwendellvaughn01.png",
+      "sourceRow": 27
+    },
+    {
+      "id": "marvel-boy",
+      "name": "Marvel Boy",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I28",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Marvel Boy👑",
+      "portrait": null,
+      "sourceRow": 28
+    },
+    {
+      "id": "domino",
+      "name": "Domino",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I29",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Domino 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/domino_uni2.png",
+      "sourceRow": 29
+    },
+    {
+      "id": "luke-cage",
+      "name": "Luke Cage",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I30",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Luke Cage 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/lukecage_uni3.png",
+      "sourceRow": 30
+    },
+    {
+      "id": "jessica-jones",
+      "name": "Jessica Jones",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I31",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Jessica Jones 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/jessicajones_uni1.png",
+      "sourceRow": 31
+    },
+    {
+      "id": "ikon",
+      "name": "Ikon",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I32",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Ikon 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ikon01.png",
+      "sourceRow": 32
+    },
+    {
+      "id": "daken",
+      "name": "Daken",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I33",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Daken 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/daken_uni1.png",
+      "sourceRow": 33
+    },
+    {
+      "id": "ikaris",
+      "name": "Ikaris",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I34",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Ikaris 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ikaris_uni1.png",
+      "sourceRow": 34
+    },
+    {
+      "id": "toxin",
+      "name": "Toxin",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I35",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Toxin 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/toxin01.png",
+      "sourceRow": 35
+    },
+    {
+      "id": "absorbing-man",
+      "name": "Absorbing Man",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I36",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Absorbing Man 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/absorbingman_uni1.png",
+      "sourceRow": 36
+    },
+    {
+      "id": "warwolf",
+      "name": "Warwolf",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I37",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Warwolf 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/warwolf01.png",
+      "sourceRow": 37
+    },
+    {
+      "id": "anti-man",
+      "name": "Anti-Man",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I38",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Anti-Man 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/antiman_uni1.png",
+      "sourceRow": 38
+    },
+    {
+      "id": "spot",
+      "name": "Spot",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I39",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Spot",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/spot01.png",
+      "sourceRow": 39
+    },
+    {
+      "id": "cassandra-nova",
+      "name": "Cassandra Nova",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I40",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Cassandra Nova 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/cassandranova01.png",
+      "sourceRow": 40
+    },
+    {
+      "id": "aphrodite",
+      "name": "Aphrodite",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I41",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Aphrodite 👑",
+      "portrait": null,
+      "sourceRow": 41
+    },
+    {
+      "id": "slapstick",
+      "name": "Slapstick",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I42",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Slapstick",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/slapstick01.png",
+      "sourceRow": 42
+    },
+    {
+      "id": "volstagg",
+      "name": "Volstagg",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I43",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support"
+      ],
+      "raw": "Volstagg 🤝",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/volstagg01.png",
+      "sourceRow": 43
+    },
+    {
+      "id": "sabretooth",
+      "name": "Sabretooth",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I44",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Needs artifact"
+      ],
+      "raw": "Sabretooth 🧩",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/sabretooth_uni2.png",
+      "sourceRow": 44
+    },
+    {
+      "id": "sword-master",
+      "name": "Sword Master",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I45",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Sword Master 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/swordmaster_uni1.png",
+      "sourceRow": 45
+    },
+    {
+      "id": "nadia-van-dyne",
+      "name": "Nadia Van Dyne",
+      "type": "Blast",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I46",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Nadia Van Dyne",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/nadiavandyne01.png",
+      "sourceRow": 46
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I47",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Support",
+        "Leadership"
+      ],
+      "raw": "Ghost 🤝👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/ghost_uni1.png",
+      "sourceRow": 47
+    },
+    {
+      "id": "us-agent",
+      "name": "US Agent",
+      "type": "Combat",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I48",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "US Agent 👑",
+      "portrait": null,
+      "sourceRow": 48
+    },
+    {
+      "id": "fantomex",
+      "name": "Fantomex",
+      "type": "Speed",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I49",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [],
+      "raw": "Fantomex",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/fantomex01.png",
+      "sourceRow": 49
+    },
+    {
+      "id": "heimdall",
+      "name": "Heimdall",
+      "type": "Universal",
+      "group": "pvp",
+      "sourceTier": "Useable",
+      "sourceCell": "I50",
+      "pve": null,
+      "pvp": "Useable",
+      "traits": [
+        "Leadership"
+      ],
+      "raw": "Heimdall 👑",
+      "portrait": "https://res.cloudinary.com/mff-master-guides/image/upload/c_scale,w_100/v1/mff/heimdall_uni1.png",
+      "sourceRow": 50
+    }
+  ],
+  "fetchedAt": "2026-12-11T15:19:11.902256+00:00",
+  "tiers": [
+    "Useable",
+    "Useful",
+    "Low Meta",
+    "High Meta",
+    "Beyond Meta"
+  ]
+}
