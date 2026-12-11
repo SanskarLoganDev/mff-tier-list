@@ -3,7 +3,7 @@ import { MAP, TICKS, chartX, chartY, COLORS, communityCharacter, matches, layout
 
 const $ = (selector) => document.querySelector(selector);
 const escape = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-const state = { query: "", type: "All", trait: "All", scope: "all" };
+const state = { query: "", type: "All", traits: [], scope: "all" };
 let data = null;
 let points = [];
 let busy = false;
@@ -195,7 +195,21 @@ $("#character-dialog").addEventListener("close", () => {
 });
 
 $("#search").addEventListener("input", (event) => { state.query = event.target.value; render(); });
-$("#trait").addEventListener("change", (event) => { state.trait = event.target.value; render(); });
+function updateTraitButtons() {
+  document.querySelectorAll("[data-trait]").forEach((button) => {
+    const active = button.dataset.trait === "All" ? state.traits.length === 0 : state.traits.includes(button.dataset.trait);
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", active);
+  });
+}
+document.querySelectorAll("[data-trait]").forEach((button) => button.addEventListener("click", () => {
+  const trait = button.dataset.trait;
+  if (trait === "All") state.traits = [];
+  else if (state.traits.includes(trait)) state.traits = state.traits.filter((selected) => selected !== trait);
+  else state.traits.push(trait);
+  updateTraitButtons();
+  render();
+}));
 $("#scope").addEventListener("change", (event) => { state.scope = event.target.value; render(); });
 document.querySelectorAll("[data-type]").forEach((button) => button.addEventListener("click", () => {
   state.type = button.dataset.type;
@@ -203,8 +217,9 @@ document.querySelectorAll("[data-type]").forEach((button) => button.addEventList
   render();
 }));
 function reset() {
-  Object.assign(state, { query: "", type: "All", trait: "All", scope: "all" });
-  $("#search").value = ""; $("#trait").value = "All"; $("#scope").value = "all";
+  Object.assign(state, { query: "", type: "All", traits: [], scope: "all" });
+  $("#search").value = ""; $("#scope").value = "all";
+  updateTraitButtons();
   $("#zoom").value = "1"; map.style.width = "100%";
   $(".map-scroll").scrollLeft = 0;
   $("[data-type='All']").click();

@@ -64,7 +64,7 @@ All characters—including all central supports and all Meme Tier characters—a
 - **Click, Enter, Space, or tap:** Details, traits, neighbors and original source cell.
 - **Search:** Find a name. Press `/` to focus the search field.
 - **Types:** Combat (red), Blast (blue), Speed (green), Universal (purple). Tooltip and accessible names also state the type.
-- **Traits:** Filter support, leadership, artifact requirement, seasonal uniform, or easy PvE.
+- **Trait buttons:** 🤝 Support, 🧩 Needs artifact, 👑 Good leadership, 📆 Seasonal uniform, and 😈 Very easy to play (PvE), read directly from the sheet's markers. Select several to show characters matching **every** selected trait. Click a selected button to remove it; **All traits** clears only trait filters. These combine with search, type and mode filters while preserving original ranks and positions.
 - **Mode filter:** Whole roster, PvE plus central characters, PvP plus central characters, or central characters only.
 - **Zoom:** Enlarge the chart; scroll within its panel on smaller screens.
 - **Reset view:** Clear filters and restore the normal zoom.

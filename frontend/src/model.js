@@ -22,10 +22,11 @@ export function communityCharacter(character) {
     pvp: both ? "Beyond Meta" : character.group === "pvp" ? character.sourceTier : null };
 }
 
-export function matches(character, { query, type, trait, scope }) {
+export function matches(character, { query, type, trait = "All", traits = [], scope }) {
   return (!query || character.name.toLowerCase().includes(query.trim().toLowerCase()))
     && (type === "All" || character.type === type)
     && (trait === "All" || character.traits.includes(trait))
+    && traits.every((selected) => character.traits.includes(selected))
     && (scope === "all" || (scope === "pve" && character.pve !== null)
       || (scope === "pvp" && character.pvp !== null)
       || (scope === "both" && character.pve !== null && character.pvp !== null));

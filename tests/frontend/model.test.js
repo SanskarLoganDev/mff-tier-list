@@ -7,6 +7,26 @@ const source = JSON.parse(readFileSync(new URL("../../data/snapshot.json", impor
 const characters = source.characters.map(communityCharacter);
 const filters = { query: "", type: "All", trait: "All", scope: "all" };
 
+test("each legend marker selects exactly the characters marked in the source", () => {
+  const markers = { "🤝": "Support", "🧩": "Needs artifact", "👑": "Leadership", "📆": "Seasonal uniform", "😈": "Easy PvE" };
+  for (const [marker, trait] of Object.entries(markers)) {
+    const expected = characters.filter((character) => character.raw.includes(marker)).map((character) => character.id);
+    const actual = characters.filter((character) => matches(character, { ...filters, traits: [trait] })).map((character) => character.id);
+    assert.deepEqual(actual, expected, marker);
+  }
+});
+
+test("multiple trait selections intersect with type, mode and search without changing positions", () => {
+  const points = layoutCharacters(characters);
+  const selected = { ...filters, query: "", type: "Universal", scope: "pvp", traits: ["Support", "Needs artifact", "Leadership"] };
+  const expected = points.filter((character) => character.type === "Universal" && character.pvp !== null
+    && ["🤝", "🧩", "👑"].every((marker) => character.raw.includes(marker)));
+  const actual = points.filter((character) => matches(character, selected));
+  assert.ok(actual.length > 0);
+  assert.deepEqual(actual, expected);
+  assert.deepEqual(points.filter((character) => matches(character, { ...filters, traits: [] })), points);
+});
+
 test("every source character has exactly one dot, including both central groups and Meme Tier", () => {
   const points = layoutCharacters(characters);
   assert.equal(points.length, characters.length);

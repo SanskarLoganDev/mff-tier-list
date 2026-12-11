@@ -59,6 +59,13 @@ Before finishing:
 
 ## Current change — 2026-12-11
 
+Source-marker filters:
+
+- Verify the five legend markers in the supplied Excel workbook; expose them as labeled toggle buttons at the top of the page.
+- Selected traits intersect (match all), combine with search/type/mode, and never change source ranks or coordinates. All traits clears trait selections; Reset view clears every filter.
+- Verify marker-to-trait matching, combined filters, toggle/reset behavior, desktop and phone layout, and source counts before delivery.
+- Completed: re-read the supplied Excel's TIER LIST legend and all characters. Marker counts matched parsed traits exactly: Support 112, Needs artifact 50, Leadership 129, Seasonal uniform 26, Easy PvE 17. Added labeled, accessible multi-select buttons; all selections intersect and retain original ranks/coordinates. All 14 frontend tests passed. Browser checks verified every marker's exact source IDs, combined traits with type/mode/search, stable coordinates, empty/reset/toggle states, keyboard activation, mobile wrapping and no JavaScript errors. Desktop/phone filter-row previews were visually reviewed; backend parsing already supported these markers and required no change.
+
 Git ignore cleanup:
 
 - Exclude `.github/` at the user's request, plus local tool/editor files, environments, caches, dependencies and generated build/test files. Keep AGENTS.md, source, tests, lockfiles and the bundled snapshot trackable.
