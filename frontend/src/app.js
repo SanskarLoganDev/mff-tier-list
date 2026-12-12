@@ -149,6 +149,69 @@ async function sync(force = false) {
 }
 
 const map = $("#tier-map");
+const explorer = $("#explorer");
+// Fullscreen displays only the selected element's descendants. Keep hover and
+// detail UI inside it so they remain usable in both normal and fullscreen view.
+explorer.append($("#character-tooltip"), $("#character-dialog"));
+let nativeFullscreen = false;
+let previousScroll = { x: 0, y: 0 };
+
+function fitMap() {
+  const scroll = $(".map-scroll");
+  let width = Math.max(650, scroll.clientWidth - 24);
+  if (explorer.classList.contains("is-expanded")) {
+    width = Math.max(650, Math.min(scroll.clientWidth - 24, scroll.clientHeight * MAP.width / MAP.height));
+  }
+  map.style.width = `${Math.max(1, width) * Number($("#zoom").value)}px`;
+}
+
+function setExpanded(active) {
+  hideTooltip();
+  explorer.classList.toggle("is-expanded", active);
+  document.body.classList.toggle("map-expanded", active);
+  $("#fullscreen").textContent = active ? "Exit fullscreen" : "⛶ Fullscreen";
+  $("#fullscreen").setAttribute("aria-pressed", active);
+  requestAnimationFrame(() => {
+    fitMap();
+    if (!active) {
+      window.scrollTo(previousScroll.x, previousScroll.y);
+      $("#fullscreen").focus({ preventScroll: true });
+    }
+  });
+}
+
+$("#fullscreen").addEventListener("click", async () => {
+  if (explorer.classList.contains("is-expanded")) {
+    if (document.fullscreenElement === explorer) await document.exitFullscreen();
+    else setExpanded(false);
+    return;
+  }
+  previousScroll = { x: window.scrollX, y: window.scrollY };
+  try {
+    if (!explorer.requestFullscreen || document.fullscreenEnabled === false) {
+      setExpanded(true);
+      return;
+    }
+    await explorer.requestFullscreen();
+    nativeFullscreen = true;
+    setExpanded(true);
+  } catch {
+    // Browsers without fullscreen support still get an expanded window view.
+    setExpanded(true);
+  }
+});
+document.addEventListener("fullscreenchange", () => {
+  if (document.fullscreenElement === explorer) {
+    nativeFullscreen = true;
+    setExpanded(true);
+  } else if (nativeFullscreen) {
+    nativeFullscreen = false;
+    setExpanded(false);
+  }
+});
+new ResizeObserver(() => {
+  if (explorer.classList.contains("is-expanded")) fitMap();
+}).observe($(".map-scroll"));
 map.addEventListener("pointerover", (event) => {
   const dot = event.target.closest(".character-dot");
   if (dot && event.pointerType !== "touch") showTooltip(dot, event);
@@ -179,6 +242,10 @@ document.addEventListener("load", (event) => { if (event.target instanceof HTMLI
 document.addEventListener("error", (event) => { if (event.target instanceof HTMLImageElement) event.target.remove(); }, true);
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") hideTooltip();
+  if (event.key === "Escape" && explorer.classList.contains("is-expanded")
+    && !document.fullscreenElement && !document.querySelector("dialog[open]")) {
+    setExpanded(false);
+  }
   if (event.key === "/" && !event.ctrlKey && !event.metaKey && !event.altKey && !event.target.closest("input, select, textarea, dialog")) { event.preventDefault(); $("#search").focus(); }
 });
 document.addEventListener("click", (event) => {
@@ -220,20 +287,20 @@ function reset() {
   Object.assign(state, { query: "", type: "All", traits: [], scope: "all" });
   $("#search").value = ""; $("#scope").value = "all";
   updateTraitButtons();
-  $("#zoom").value = "1"; map.style.width = "100%";
+  $("#zoom").value = "1"; fitMap();
   $(".map-scroll").scrollLeft = 0;
   $("[data-type='All']").click();
 }
-$("#zoom").addEventListener("input", (event) => {
+$("#zoom").addEventListener("input", () => {
   hideTooltip();
-  map.style.width = `${Math.max(650, $(".map-scroll").clientWidth - 24) * Number(event.target.value)}px`;
+  fitMap();
 });
 $("#reset").addEventListener("click", reset);
 $("#clear-filters").addEventListener("click", reset);
 $("#refresh").addEventListener("click", () => sync(true));
 $("#open-about").addEventListener("click", () => $("#about-dialog").showModal());
 $(".map-scroll").addEventListener("scroll", hideTooltip);
-window.addEventListener("resize", hideTooltip);
+window.addEventListener("resize", () => { hideTooltip(); fitMap(); });
 sync();
 setInterval(() => { if (!document.hidden) sync(); }, 60000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sync(); });

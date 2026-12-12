@@ -54,6 +54,10 @@ Galactus is first in High Meta PvP. Stryfe is last in that tier, but still outra
 
 Every character has a distinct ranking coordinate on its relevant axis. Tier labels are axis ticks, with no boxes, grids of characters, separate strips, connecting paths or prose inside the plot. A lower-tier character can never overtake a higher-tier character through layout. Stable spread on the other axis keeps specialist circles apart; that spread is for readability, not an extra opposite-mode rating. Axis spacing expresses source order, not measured differences in power.
 
+For a specialist, its ranked position is `s = tier_start + tier_width × (1 − row_rank / (tier_count + 1))`. The four specialist tiers use starts 0.14, 0.31, 0.48 and 0.65, each with width 0.17. The initial visual spread is `v = s × (0.12 + 0.60 × h)`, where `h` is a stable number from the character ID between 0 and 1. A PvE specialist uses `s` horizontally and `v` vertically; a PvP specialist uses `s` vertically and `v` horizontally. Only the coordinate containing `s` is a source ranking. The other coordinate cannot be used to infer that specialist's opposite-mode quality.
+
+If circles touch, the code tries offsets of 0, +9, −9, +18, −18 pixels, and so on, only on the visual-spacing axis. The ranked coordinate is never moved. Central characters use their source order on both axes, with no cosmetic spread. An invariant test changes every character's spread seed and checks that all ranks and ranked-axis coordinates remain identical.
+
 Hover details show the character’s **rank within their tier/group** and, for PvE/PvP specialists, their sequential order across that mode’s four source columns. Central fighters and top supports retain their separate group labels and within-group ranks, plus their shared center-column position. Selecting a character shows the neighbors immediately above and below in that source ordering, including tier boundaries.
 
 All characters—including all central supports and all Meme Tier characters—are drawn by default. There are no preview limits or hidden “more” groups. Filtering preserves the original positions and rank numbers.
@@ -67,6 +71,7 @@ All characters—including all central supports and all Meme Tier characters—a
 - **Trait buttons:** 🤝 Support, 🧩 Needs artifact, 👑 Good leadership, 📆 Seasonal uniform, and 😈 Very easy to play (PvE), read directly from the sheet's markers. Select several to show characters matching **every** selected trait. Click a selected button to remove it; **All traits** clears only trait filters. These combine with search, type and mode filters while preserving original ranks and positions.
 - **Mode filter:** Whole roster, PvE plus central characters, PvP plus central characters, or central characters only.
 - **Zoom:** Enlarge the chart; scroll within its panel on smaller screens.
+- **Fullscreen:** Expand the chart and its filters to the screen. Hover details, character dialogs and zoom still work. Use **Exit fullscreen** or **Esc** to return; selections and ranks are preserved. Browsers that cannot enter native fullscreen expand the chart to the browser window instead.
 - **Reset view:** Clear filters and restore the normal zoom.
 
 The page is read-only. The superseded personal-rating UI is gone; any old browser-local rating data is left untouched and is not used by this map.

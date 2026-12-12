@@ -59,6 +59,12 @@ Before finishing:
 
 ## Current change — 2026-12-11
 
+Larger dots and fullscreen: increase dot radius modestly without changing ranked coordinates; keep edge dots inside the plot. Add native fullscreen for the explorer with an expanded-window fallback. Preserve filters, zoom, hover portraits and dialogs (these must be descendants of the fullscreen element), support exit/Escape, and verify normal/fullscreen desktop and phone layouts plus ranking invariants.
+Completed: normal radius increased from 3.5 to 4 (edge dots grow to the available boundary). Compared all 294 characters against the committed model: every rank and x/y coordinate stayed identical, and every radius increased. All 15 frontend tests passed. Headless Chrome verified real native fullscreen, viewport fitting, hover/details inside fullscreen, preserved filters/zoom, exit button and browser exit events, plus a rejected-API fallback at phone width with tap details and Escape. No JavaScript errors or page-wide mobile overflow occurred. Fullscreen desktop and expanded-phone screenshots were visually reviewed. README documents the controls; backend was unchanged.
+
+Spread verification: explain the primary rank formula and cosmetic spread separately. Verify the spread cannot change ranks or the ranked coordinate by changing every character ID (the cosmetic seed), comparing by source cell, and checking all ranked axes plus both axes for central characters. No production ranking/layout behavior should change for this explanation.
+Result: all 15 frontend tests passed, including the new spread-independence invariant for every source character. Visual positions changed on unspecified axes, while source ranks and ranked coordinates stayed identical; central coordinates stayed identical on both axes. README records the exact formulas. No production code changed.
+
 Source-marker filters:
 
 - Verify the five legend markers in the supplied Excel workbook; expose them as labeled toggle buttons at the top of the page.

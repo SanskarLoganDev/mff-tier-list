@@ -2,6 +2,7 @@
 export const TIERS = ["Useable", "Useful", "Low Meta", "High Meta", "Beyond Meta"];
 export const COLORS = { Combat: "#cf4549", Blast: "#2878bf", Speed: "#26835a", Universal: "#8554b5", Unknown: "#657080" };
 export const MAP = { width: 1100, height: 680, left: 96, right: 30, top: 26, bottom: 92 };
+export const DOT_RADIUS = 4;
 export const TICKS = [
   { label: "Meme", value: 0 }, { label: "Useable", value: .14 },
   { label: "Useful", value: .31 }, { label: "Low Meta", value: .48 },
@@ -74,7 +75,10 @@ export function layoutCharacters(characters) {
         }
       }
       const peers = members.filter((member) => member.group === character.group);
-      points.push({ ...character, region: group.key, x, y, radius: 3.5,
+      // Keep existing coordinates, including edge dots, when increasing size.
+      const radius = Math.min(DOT_RADIUS, x - MAP.left, MAP.width - MAP.right - x,
+        y - MAP.top, MAP.height - MAP.bottom - y);
+      points.push({ ...character, region: group.key, x, y, radius,
         sourceRow: row(character), rankInTier: peers.findIndex((member) => member.id === character.id) + 1,
         tierSize: peers.length, columnRank: index + 1, columnSize: members.length,
         modeRank: modeLists[character.group] ? modeLists[character.group].findIndex((member) => member.id === character.id) + 1 : null });

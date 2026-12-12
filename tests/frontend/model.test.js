@@ -152,3 +152,21 @@ test("a source row swap changes the plotted ranks without depending on input arr
   assert.equal(galactus.rankInTier, galactus.tierSize);
   assert.ok(stryfe.y < galactus.y);
 });
+
+test("changing cosmetic spread cannot change any source rank or ranked-axis coordinate", () => {
+  const original = layoutCharacters(characters);
+  const differentSpread = layoutCharacters(characters.map((character) => ({ ...character, id: `different-spread-${character.id}` })));
+  const byCell = new Map(differentSpread.map((point) => [point.sourceCell, point]));
+  let spreadChanged = false;
+  for (const point of original) {
+    const changed = byCell.get(point.sourceCell);
+    assert.equal(changed.rankInTier, point.rankInTier, point.name);
+    assert.equal(changed.modeRank, point.modeRank, point.name);
+    assert.equal(changed.columnRank, point.columnRank, point.name);
+    if (point.group === "pvp") assert.equal(changed.y, point.y, point.name);
+    else assert.equal(changed.x, point.x, point.name);
+    if (point.region === "central") assert.equal(changed.y, point.y, point.name);
+    else if (changed.x !== point.x || changed.y !== point.y) spreadChanged = true;
+  }
+  assert.ok(spreadChanged, "The visual spread must actually change for this check to be meaningful.");
+});
