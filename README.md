@@ -64,6 +64,8 @@ All characters—including all central supports and all Meme Tier characters—a
 
 ## Controls
 
+Text throughout the page, chart axes, hover cards and dialogs uses larger sizes. The chart keeps a readable minimum width and scrolls within its panel on smaller screens. A highlighted **Important context** notice above the filters explains that spread on a specialist's other axis is not an additional rating; this notice stays inside the fullscreen view too.
+
 - **Hover or keyboard focus:** Name, portrait if available, character type, tier and rank.
 - **Click, Enter, Space, or tap:** Details, traits, neighbors and original source cell.
 - **Search:** Find a name. Press `/` to focus the search field.

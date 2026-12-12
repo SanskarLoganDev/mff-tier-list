@@ -47,7 +47,10 @@ function render() {
     : "A stronger tier always outranks the next weaker tier.";
   $("#ranking-example").textContent = boundaryExample;
   $("#map-background").innerHTML = `
-    ${TICKS.map((tick) => `<line x1="${chartX(tick.value)}" y1="${chartY(0)}" x2="${chartX(tick.value)}" y2="${chartY(1)}" class="grid-line"/><line x1="${chartX(0)}" y1="${chartY(tick.value)}" x2="${chartX(1)}" y2="${chartY(tick.value)}" class="grid-line"/><text x="${chartX(tick.value)}" y="${chartY(0) + 25}" class="x-tick">${tick.label}</text><text x="${chartX(0) - 12}" y="${chartY(tick.value) + 4}" class="y-tick">${tick.label}</text>`).join("")}
+    ${TICKS.map((tick) => {
+      const words = tick.label.split(" ");
+      return `<line x1="${chartX(tick.value)}" y1="${chartY(0)}" x2="${chartX(tick.value)}" y2="${chartY(1)}" class="grid-line"/><line x1="${chartX(0)}" y1="${chartY(tick.value)}" x2="${chartX(1)}" y2="${chartY(tick.value)}" class="grid-line"/><text x="${chartX(tick.value)}" y="${chartY(0) + 25}" class="x-tick">${tick.label}</text><text x="${chartX(0) - 12}" y="${chartY(tick.value) + 4 - (words.length - 1) * 8}" class="y-tick">${words.map((word, index) => `<tspan x="${chartX(0) - 12}" dy="${index ? "1.15em" : "0"}">${word}</tspan>`).join("")}</text>`;
+    }).join("")}
     <path d="M${chartX(0)} ${chartY(1)} V${chartY(0)} H${chartX(1)}" class="axis-line"/>
     <text x="${(chartX(0) + chartX(1)) / 2}" y="${MAP.height - 21}" class="axis-title">PvE rank → stronger</text>
     <text transform="translate(18 ${(chartY(0) + chartY(1)) / 2}) rotate(-90)" class="axis-title">PvP rank → stronger</text>`;
@@ -158,9 +161,9 @@ let previousScroll = { x: 0, y: 0 };
 
 function fitMap() {
   const scroll = $(".map-scroll");
-  let width = Math.max(650, scroll.clientWidth - 24);
+  let width = Math.max(1000, scroll.clientWidth - 24);
   if (explorer.classList.contains("is-expanded")) {
-    width = Math.max(650, Math.min(scroll.clientWidth - 24, scroll.clientHeight * MAP.width / MAP.height));
+    width = Math.max(1000, Math.min(scroll.clientWidth - 24, scroll.clientHeight * MAP.width / MAP.height));
   }
   map.style.width = `${Math.max(1, width) * Number($("#zoom").value)}px`;
 }
